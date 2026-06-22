@@ -1,6 +1,10 @@
 # examenopdracht
 
 ## Project setup
+1. Clone project
+2. Maak een .env bestand aan (zoals de env example)
+3. Voeg TMDB API key toe
+
 ```
 npm install
 ```
